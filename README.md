@@ -78,27 +78,3 @@ Withdraw → Enter account ID and amount to withdraw (checks balance).
 
 Check Balance → Displays current balance of the account.
 
-6.**📌 Future Enhancements**
-
-Add fund transfer between accounts.
-
-Implement account statements and transaction logs.
-
-Upgrade to a GUI-based interface (Swing/JavaFX).
-
-Deploy on cross-platform environments.
-
-**📖 Learning Outcomes**
-
-Practical implementation of OOP principles in Java.
-
-Hands-on experience with JDBC and SQL CRUD operations.
-
-Understanding database-driven applications.
-
-Improved logical reasoning and problem-solving through modular system design.
-
-**👨‍💻 Author**
-
-Muhammed Anas
-B.E. Artificial Intelligence & Machine Learning
